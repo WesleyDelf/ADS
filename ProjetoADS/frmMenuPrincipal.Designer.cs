@@ -45,6 +45,7 @@
             this.btnCliente.TabIndex = 0;
             this.btnCliente.Text = "Cliente";
             this.btnCliente.UseVisualStyleBackColor = true;
+            this.btnCliente.Click += new System.EventHandler(this.btnCliente_Click);
             // 
             // btnProduto
             // 
@@ -55,6 +56,7 @@
             this.btnProduto.TabIndex = 1;
             this.btnProduto.Text = "Produto";
             this.btnProduto.UseVisualStyleBackColor = true;
+            this.btnProduto.Click += new System.EventHandler(this.btnProduto_Click);
             // 
             // btnFornecedor
             // 
@@ -65,6 +67,7 @@
             this.btnFornecedor.TabIndex = 2;
             this.btnFornecedor.Text = "Fornecedor";
             this.btnFornecedor.UseVisualStyleBackColor = true;
+            this.btnFornecedor.Click += new System.EventHandler(this.btnFornecedor_Click);
             // 
             // btnNotaFiscal
             // 
@@ -75,6 +78,7 @@
             this.btnNotaFiscal.TabIndex = 3;
             this.btnNotaFiscal.Text = "Nota Fiscal";
             this.btnNotaFiscal.UseVisualStyleBackColor = true;
+            this.btnNotaFiscal.Click += new System.EventHandler(this.btnNotaFiscal_Click);
             // 
             // btnSair
             // 
@@ -85,6 +89,7 @@
             this.btnSair.TabIndex = 4;
             this.btnSair.Text = "Sair";
             this.btnSair.UseVisualStyleBackColor = true;
+            this.btnSair.Click += new System.EventHandler(this.btnSair_Click);
             // 
             // frmMenuPrincipal
             // 
